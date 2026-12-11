@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Personal Training Prescription",
+    "revision": "07.2",
+    "date": "2026-12-07",
+    "source": "LiftTrace workouts 2026-11-30 to 2026-12-06, exported 7 Dec 2026",
+    "cardioWeeklyTargetMin": 150,
+    "notes": [
+      "Keep 2-3 RIR initially; 1-2 only for well-tolerated exercises. No forced failure.",
+      "Progress by adding technically correct reps within range; when all sets reach top range at target RIR for two sessions, consider smallest available load increase.",
+      "Deload if fatigue accumulates: reduce sets 30-40%, load as needed.",
+      "Rest 180s compounds, 150s isolation, shorter for core/balance. For unilateral work, rest after both sides.",
+      "Wednesday/Saturday are rest or easy walking days."
+    ]
+  },
+  "days": [
+    {
+      "id": "day1",
+      "name": "Monday / Day 1",
+      "weekday": "Monday",
+      "cardio": { "type": "treadmill", "minutes": 25, "note": "After lifting; 4.5-5.5 km/h and 0-3% incline as tolerated; talk test." },
+      "exercises": [
+        { "name": "Leg press", "loadKg": [130, 140], "sets": 3, "reps": [10, 12], "restSec": 180, "rir": "2-3", "cue": "Start low; pelvis supported, comfortable depth, knees track toes; no bouncing." },
+        { "name": "Hip thrust", "loadKg": [87.5, 87.5], "sets": 4, "reps": [10, 12], "restSec": 180, "rir": "2", "cue": "Finish with glutes, not lumbar extension." },
+        { "name": "Bulgarian split squat", "loadKg": [42.5, 47.5], "sets": 3, "reps": [8, 12], "perSide": true, "restSec": 180, "rir": "2-3", "cue": "Use stable support; left first; match right; avoid twisting." },
+        { "name": "Seated calf raise", "loadKg": [57.5, 57.5], "sets": 3, "reps": [12, 15], "restSec": 150, "rir": "1-2", "cue": "Thigh pads; controlled heel rise; no bouncing." },
+        { "name": "Leg curl", "loadKg": [7, 7], "sets": 3, "reps": [12, 15], "restSec": 150, "rir": "1-2", "cue": "Trial only on same equipment; stable pelvis." },
+        { "name": "Bird dog", "loadKg": null, "sets": 3, "reps": [8, 8], "perSide": true, "restSec": 60, "rir": "Technique", "cue": "Reach opposite arm and leg; keep pelvis level." },
+        { "name": "Single-leg balance", "loadKg": null, "sets": 2, "reps": [30, 30], "unit": "sec/leg", "perSide": true, "restSec": 45, "rir": "Technique", "cue": "Near support; eyes open." }
+      ]
+    },
+    {
+      "id": "day2",
+      "name": "Tuesday / Day 2",
+      "weekday": "Tuesday",
+      "cardio": { "type": "treadmill", "minutes": 30, "note": "After lifting; 4.5-5.5 km/h and 0-3% incline as tolerated; talk test." },
+      "exercises": [
+        { "name": "Barbell bench press", "loadKg": [57.5, 57.5], "sets": 4, "reps": [6, 10], "restSec": 180, "rir": "1-2", "cue": "Use safeties or spotter; neutral wrist; no excessive arch." },
+        { "name": "Chest-supported dumbbell row", "loadKg": [26.25, 28.75], "sets": 4, "reps": [8, 12], "restSec": 180, "rir": "2-3", "cue": "Chest supported; avoid painful gripping." },
+        { "name": "Seated dumbbell press", "loadKg": [42.5, 42.5], "sets": 3, "reps": [8, 12], "restSec": 180, "rir": "2", "cue": "Back supported; no lumbar arch." },
+        { "name": "Lat pulldown", "loadKg": [53.75, 53.75], "sets": 3, "reps": [8, 12], "restSec": 180, "rir": "2-3", "cue": "Pull toward upper chest; comfortable grip; reassess if attachment changes." },
+        { "name": "Machine lateral raise", "loadKg": [45, 51], "sets": 2, "reps": [12, 15], "restSec": 150, "rir": "2-3", "cue": "Upper-arm pads; no hand loading; trial resistance." },
+        { "name": "Face pull", "loadKg": [30, 30], "sets": 2, "reps": [12, 15], "restSec": 150, "rir": "2-3", "cue": "Pull toward face; no painful grip." },
+        { "name": "Plank", "loadKg": null, "sets": 2, "reps": [45, 60], "unit": "sec", "restSec": 75, "rir": "Technique", "cue": "Brace; stop before sagging." },
+        { "name": "Pallof press", "loadKg": null, "sets": 2, "reps": [10, 12], "perSide": true, "restSec": 75, "rir": "Technique", "cue": "Resist cable rotation; ribs over pelvis." }
+      ]
+    },
+    {
+      "id": "day3",
+      "name": "Thursday / Day 3",
+      "weekday": "Thursday",
+      "cardio": { "type": "treadmill", "minutes": 40, "note": "After lifting; 4.5-5.5 km/h and 0-3% incline as tolerated; talk test." },
+      "exercises": [
+        { "name": "Side plank", "loadKg": null, "sets": 2, "reps": [30, 60], "unit": "sec/side", "perSide": true, "restSec": 75, "rir": "Technique", "cue": "Elbow below shoulder; stop before losing alignment." },
+        { "name": "Glute bridge", "loadKg": null, "sets": 3, "reps": [12, 15], "restSec": 60, "rir": "Technique", "cue": "Lift hips without lumbar arch." },
+        { "name": "Hip mobility", "loadKg": null, "sets": 1, "reps": [5, 5], "unit": "min", "restSec": 45, "rir": "Technique", "cue": "Gentle hip flexor mobility; no forced range." },
+        { "name": "Ankle mobility", "loadKg": null, "sets": 2, "reps": [10, 10], "perSide": true, "restSec": 45, "rir": "Technique", "cue": "Knee toward wall, heel down." },
+        { "name": "Thoracic mobility", "loadKg": null, "sets": 2, "reps": [8, 8], "perSide": true, "restSec": 45, "rir": "Technique", "cue": "Gentle upper-back rotation; avoid forced lumbar twist." },
+        { "name": "Single-leg balance", "loadKg": null, "sets": 2, "reps": [30, 30], "unit": "sec/leg", "perSide": true, "restSec": 45, "rir": "Technique", "cue": "Near support; eyes open." },
+        { "name": "Modified McGill curl-up", "loadKg": null, "sets": 2, "reps": [6, 8], "restSec": 60, "rir": "Technique", "cue": "One knee bent; small head/shoulder lift; hold 5-8 sec." }
+      ]
+    },
+    {
+      "id": "day4",
+      "name": "Friday / Day 4",
+      "weekday": "Friday",
+      "cardio": { "type": "treadmill", "minutes": 25, "note": "After lifting; 4.5-5.5 km/h and 0-3% incline as tolerated; talk test." },
+      "exercises": [
+        { "name": "Leg press", "loadKg": [120, 130], "sets": 3, "reps": [12, 15], "restSec": 180, "rir": "2-3", "cue": "Controlled depth; no fast leg press." },
+        { "name": "Supported split squat", "loadKg": [50, 55], "sets": 3, "reps": [10, 12], "perSide": true, "restSec": 180, "rir": "2-3", "cue": "Stable support; left first; no twisting." },
+        { "name": "Hip thrust", "loadKg": [87.5, 87.5], "sets": 3, "reps": [12, 12], "restSec": 180, "rir": "2", "cue": "Glutes drive movement; no lumbar extension." },
+        { "name": "Leg curl", "loadKg": [7, 7], "sets": 3, "reps": [12, 15], "restSec": 150, "rir": "1-2", "cue": "Confirm equipment and resistance convention." },
+        { "name": "Seated calf raise", "loadKg": [50, 50], "sets": 3, "reps": [15, 20], "restSec": 150, "rir": "1-2", "cue": "Controlled heel rise." },
+        { "name": "Hip abduction machine", "loadKg": null, "sets": 2, "reps": [15, 20], "restSec": 150, "rir": "1-2", "cue": "Back supported; controlled outward movement.", "loadNote": "Light trial" },
+        { "name": "Pallof press", "loadKg": null, "sets": 2, "reps": [10, 10], "perSide": true, "restSec": 75, "rir": "Technique", "cue": "Resist rotation.", "loadNote": "Light" }
+      ]
+    },
+    {
+      "id": "day5",
+      "name": "Sunday / Day 5",
+      "weekday": "Sunday",
+      "cardio": { "type": "treadmill", "minutes": 30, "note": "After lifting; 4.5-5.5 km/h and 0-3% incline as tolerated; talk test." },
+      "exercises": [
+        { "name": "Incline dumbbell press", "loadKg": [47.5, 47.5], "sets": 3, "reps": [10, 12], "restSec": 180, "rir": "1-2", "cue": "Supported bench; neutral wrist." },
+        { "name": "Seated cable row", "loadKg": [60.75, 60.75], "sets": 3, "reps": [10, 15], "restSec": 180, "rir": "2-3", "cue": "Stable torso; no jerking or painful grip." },
+        { "name": "Machine lateral raise", "loadKg": [51, 51], "sets": 3, "reps": [12, 15], "restSec": 150, "rir": "1-2", "cue": "Upper-arm pads; no hand loading." },
+        { "name": "Face pull", "loadKg": [30, 30], "sets": 3, "reps": [12, 15], "restSec": 150, "rir": "2-3", "cue": "Controlled pull toward face." },
+        { "name": "Machine chest press", "loadKg": [52.5, 52.5], "sets": 3, "reps": [10, 12], "restSec": 180, "rir": "1-2", "cue": "Back supported; comfortable range." },
+        { "name": "Triceps pushdown", "loadKg": [35, 35], "sets": 3, "reps": [12, 15], "restSec": 150, "rir": "1-2", "cue": "Elbows stable; neutral wrist." },
+        { "name": "Dumbbell curl", "loadKg": [10, 10], "sets": 3, "reps": [12, 12], "restSec": 150, "rir": "2-3", "cue": "Conditional: omit if forearm symptoms; no forced supination.", "conditional": true }
+      ]
+    }
+  ]
+}

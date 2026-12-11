@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1115">
+  <meta name="description" content="Gym Workout PWA - track workouts based on a fixed plan">
+  <title>LiftTrack — Gym Workout</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-theme="dark">
+  <div id="app">
+    <!-- Header -->
+    <header class="app-header">
+      <button class="icon-btn" id="btn-settings" aria-label="Settings">⚙️</button>
+      <h1 id="screen-title">LiftTrack</h1>
+      <div class="header-spacer"></div>
+    </header>
+
+    <!-- Main content -->
+    <main id="main-content">
+      <!-- Home screen -->
+      <section id="screen-home" class="screen active">
+        <div class="week-summary" id="week-summary"></div>
+        <div class="day-list" id="day-list"></div>
+      </section>
+
+      <!-- Workout screen -->
+      <section id="screen-workout" class="screen">
+        <div class="workout-header">
+          <button class="btn btn-ghost" id="btn-back-home">← Back</button>
+          <h2 id="workout-day-name"></h2>
+        </div>
+        <div class="cardio-card" id="warmup-card" style="border-left:3px solid var(--primary)">
+          <h3>🔥 Warm-up</h3>
+          <p>Easy walking 3–5 min, then 1–2 lighter sets of the first exercise. Check below when ready.</p>
+          <div class="sets-row" id="warmup-checks"></div>
+        </div>
+        <div class="exercise-list" id="exercise-list"></div>
+        <div class="cardio-card" id="cardio-card"></div>
+        <button class="btn btn-primary" id="btn-finish-workout" style="width:100%;margin-top:4px;padding:14px;font-size:1rem">
+          🏁 Finish workout
+        </button>
+      </section>
+
+      <!-- History screen -->
+      <section id="screen-history" class="screen">
+        <h2>History</h2>
+        <div class="history-controls">
+          <select id="history-exercise-select"></select>
+          <select id="history-range-select">
+            <option value="30">Last 30 days</option>
+            <option value="90" selected>Last 90 days</option>
+            <option value="365">Last year</option>
+          </select>
+        </div>
+        <canvas id="history-chart" width="600" height="300"></canvas>
+        <div class="history-stats" id="history-stats"></div>
+
+        <h2 style="margin-top:24px">Weekly volume</h2>
+        <canvas id="volume-chart" width="600" height="260"></canvas>
+        <p class="settings-info" id="volume-note"></p>
+
+        <h2 style="margin-top:24px">Progression &amp; recovery</h2>
+        <div id="progress-cards"></div>
+      </section>
+
+      <!-- Settings screen -->
+      <section id="screen-settings" class="screen">
+        <h2>Settings</h2>
+        <div class="setting-row">
+          <label for="theme-select">Theme</label>
+          <select id="theme-select">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+            <option value="system">System</option>
+          </select>
+        </div>
+        <div class="setting-row">
+          <label for="sound-toggle">Sound on timer end</label>
+          <input type="checkbox" id="sound-toggle" checked>
+        </div>
+        <div class="setting-row">
+          <button class="btn btn-danger" id="btn-clear-data">Clear all workout data</button>
+        </div>
+        <p class="settings-info">Plan: <span id="plan-revision"></span></p>
+      </section>
+    </main>
+
+    <!-- Bottom navigation -->
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-screen="home">🏠<span>Home</span></button>
+      <button class="nav-btn" data-screen="history">📊<span>History</span></button>
+    </nav>
+
+    <!-- Rest timer overlay -->
+    <div id="rest-timer" class="rest-overlay hidden">
+      <div class="rest-content">
+        <h3>Rest</h3>
+        <div class="rest-time" id="rest-time-display">3:00</div>
+        <div class="rest-controls">
+          <button class="btn btn-secondary" id="btn-rest-skip">Skip</button>
+          <button class="btn btn-primary" id="btn-rest-add">+30s</button>
+        </div>
+        <p class="rest-next" id="rest-next-up"></p>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden"></div>
+  </div>
+
+  <script src="js/db.js"></script>
+  <script src="js/plan.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

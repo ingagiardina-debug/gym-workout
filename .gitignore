@@ -1,0 +1,11 @@
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
+
+# Local dev server artifacts
+node_modules/
+dist/
+
+# Extracted reference text (keep out of the deployed site)
+manual.txt
