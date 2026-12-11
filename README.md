@@ -44,6 +44,7 @@ js/db.js            IndexedDB data layer
 js/plan.js          Plan loader & helpers
 js/timer.js         Rest timer controller
 js/charts.js        Canvas charts
+v1.0
 js/app.js           Main app controller
 data/plan.json      Workout plan (Rev 07.2)
 icons/              PWA icons
